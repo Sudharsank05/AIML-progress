@@ -4,6 +4,9 @@ useful_cmds.txt
 # macOS
 .DS_Store
 
+# Gradio
+.gradio/
+
 # Jupyter
 .ipynb_checkpoints/
 
