@@ -4,6 +4,7 @@ imbalanced-learn
 ipykernel
 joblib
 matplotlib
+nltk
 numpy
 pandas
 scikit-learn
