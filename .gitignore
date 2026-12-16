@@ -36,3 +36,7 @@ valid/
 *.onnx
 *.pkl
 *.joblibdeep-learning/NLP/Movie-Reviewer-Project/
+
+
+# API
+*.env
