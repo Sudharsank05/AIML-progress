@@ -65,8 +65,8 @@ Mall customer clustering with K-means, hierarchical clustering and DBSCAN, and a
 | Machine learning | Regression, classification, ensembles, tuning | Done |
 | Unsupervised learning | Clustering, PCA, song suggester project | Done |
 | Deep learning | ANN, CNN, NLP, RNN | Done |
-| Computer vision | OpenCV, feature matching, image processing | In progress |
-| GenAI and Transformers | Transformers, LLM applications | Upcoming |
+| Computer vision | OpenCV, feature matching, image processing | Done |
+| GenAI and Transformers | Transformers, LLM applications | In Progress |
 | MLOps | Packaging and deploying models | Upcoming |
 
 ---
