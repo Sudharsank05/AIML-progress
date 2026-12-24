@@ -32,12 +32,12 @@ End-to-end AI/ML work built through the AI/ML program at Xplore IT Corp (XIC). T
 ### Food image classification (CNN, transfer learning, YOLO)
 An 11-class food image classifier comparing three approaches: a custom CNN baseline, transfer learning with DenseNet121, and YOLO26 classification, with a side-by-side model comparison.
 **Stack:** TensorFlow/Keras, Ultralytics YOLO
-**Result:** `[add best accuracy here]`
+
 
 ### Tweet emotion detection (RNN family + Gradio)
 Trains and compares SimpleRNN, LSTM, Bidirectional LSTM and GRU on tweet text, saves the best model, and serves it through a Gradio UI.
 **Stack:** TensorFlow/Keras, scikit-learn, Gradio
-**Result:** `[add best model and accuracy here]`
+
 
 ### Movie review sentiment (NLP)
 Text pipeline covering tokenization, stemming/lemmatization, stop-word and emoji handling, with a Gradio front end. Includes a word embeddings experiment (gensim) on food data.
